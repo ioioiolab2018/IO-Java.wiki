@@ -1,0 +1,1 @@
+![](C:\Users\Elater\Desktop\Clipboard04.jpg)
