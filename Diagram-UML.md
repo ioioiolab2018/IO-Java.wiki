@@ -1,1 +1,1 @@
-![Diagram uml](https://i.imgur.com/ptHzTC0.jpg)
+![](https://i.imgur.com/ptHzTC0.jpg)
