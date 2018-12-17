@@ -1,1 +1,1 @@
-![](C:\Users\Elater\Desktop\Clipboard04.jpg)
+https://i.imgur.com/ptHzTC0.jpg
