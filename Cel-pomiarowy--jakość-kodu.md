@@ -5,6 +5,7 @@ W odniesieniu do przejrzystości kodu
 Z perspektywy programisty
 W kontekście użytkowania go przez innych członków zespołu
 
+....
 
 Najlepszą do tego metryką będzie NBD (Nested Block Depth), która sprawdzi zagłębienia w kodzie:
 
@@ -16,6 +17,7 @@ Zaawansowany:   3 poziomy
 
 Trudny:   4 poziomy
 
+....
 
 Maksymalny poziom NBD w klasach:
 
@@ -45,6 +47,7 @@ Klasa NetworkOperations:  4
 
 Klasa PathFinder: 1
 
+....
 
 Wnioski: Zdecydowana większość klas nie przekracza poziomu 2 NBD, więc uznawane są za przystępne. Poziom trzeci osiągnęły główne algorytmy takie jak BFS, Greedy oraz Data z której korzysta większość naszych funkcji. Z racji na złożoność tych algorytmów ciężko jest napisać prostszy kod. Popracować zapewne można byłoby nad klasą NetworkOperations, której poziom został zdefiniowany jako trudny dla innego programisty, próbującego zanalizować ten kod.
 
