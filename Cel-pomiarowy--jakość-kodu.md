@@ -14,10 +14,15 @@ Trudny:   4 poziomy
 Maksymalny poziom NBD w klasach:
 
 Klasa Connections: 1
+
 Klasa Data: 3
+
 Klasa Network: 1
+
 Klasa Node: 1 
+
 Klasa NodeType: 1
+
 Klasa Result: 1
 Klasa TemporaryPath:  2
 Klasa BFS: 3
