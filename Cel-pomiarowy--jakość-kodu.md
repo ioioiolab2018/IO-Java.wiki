@@ -12,6 +12,7 @@ Zaawansowany:   3 poziomy
 Trudny:   4 poziomy
 
 Maksymalny poziom NBD w klasach:
+
 Klasa Connections: 1
 Klasa Data: 3
 Klasa Network: 1
